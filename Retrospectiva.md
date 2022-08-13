@@ -1,3 +1,3 @@
 # Retrospectiva
 
-[Retrospectiva](https://ideaboardz.com/for/Script/4601092)
+[Retrospectiva IdeaBoardz](https://ideaboardz.com/for/Script/4601092)
